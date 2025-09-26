@@ -12,7 +12,6 @@
       "options": {
         "outputPath": "dist/apps/dark",
         "browser": "apps/dark/src/main.ts",
-        "polyfills": ["zone.js"],
         "tsConfig": "apps/dark/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
         "assets": [

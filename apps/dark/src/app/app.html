@@ -1,2 +1,13 @@
-<app-nx-welcome></app-nx-welcome>
+
 <router-outlet></router-outlet>
+<h1> Contador: {{ contador$ | async }}</h1>
+<h2 > Mensaje:{{messaje()}}</h2>
+
+<button  (click)="metodoCambiar()">Cambiar</button>
+
+<p>{{ obs$ | async }}</p>
+<p>{{ count$ | async }}</p>
+
+<!-- https://superfile.dev/configure/config-file-path -->
+
+<!-- <button (mousemove)="messaje()" (click)="metodoCambiar()">Cambiar</button> -->
